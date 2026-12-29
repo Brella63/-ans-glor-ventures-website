@@ -626,8 +626,14 @@ p {
   margin-top: 0.25rem;
 }
 
+.shop-pay-note {
+  margin: 1.1rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .shop-store {
-  margin: 1.4rem 0 0;
+  margin: 0.7rem 0 0;
 }
 
 .shop-store .text-link {
