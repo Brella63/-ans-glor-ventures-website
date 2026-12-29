@@ -10,19 +10,19 @@
     />
     <meta name="theme-color" content="#0F1E1A" />
     <meta property="og:title" content="ANS-GLOR VENTURES" />
-    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image" content="./og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Outfit:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="stylesheet" href="./src/styles.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -501,17 +501,28 @@
               </div>
 
               <button class="btn btn-gold btn-block" type="submit">Review request</button>
-              <p class="form-note">No payment is taken on this page. Submitting prepares a summary you can send to the sourcing desk.</p>
+              <p class="form-note">No payment is taken on this page. Submitting prepares a summary you can send on WhatsApp or by email.</p>
+              <noscript>
+                <p class="form-note">
+                  This form needs JavaScript. You can still
+                  <a href="https://wa.me/233247904237">send the request on WhatsApp (+233 24 790 4237)</a>
+                  or
+                  <a href="mailto:kuebutornyewisdom@gmail.com?subject=ANS-GLOR%20VENTURES%20inquiry">email kuebutornyewisdom@gmail.com</a>.
+                </p>
+              </noscript>
             </form>
 
             <div class="confirm-panel" id="confirm-panel" hidden>
               <p class="eyebrow">Request ready</p>
               <h3>Confirm your inquiry</h3>
-              <p>Review the summary below, then send it on WhatsApp or copy it for your records.</p>
+              <p>Review the summary below, then send it on WhatsApp, by email, or copy it for your records.</p>
               <dl class="summary-list" id="summary-list"></dl>
               <div class="confirm-actions">
                 <a class="btn btn-gold" id="whatsapp-send" href="https://wa.me/233247904237" target="_blank" rel="noopener noreferrer">
                   Send Request on WhatsApp (024 790 4237)
+                </a>
+                <a class="btn btn-outline" id="email-send" href="mailto:kuebutornyewisdom@gmail.com">
+                  Send request by email
                 </a>
                 <button class="btn btn-outline" type="button" id="copy-request">Copy request</button>
                 <button class="btn btn-ghost-dark" type="button" id="edit-request">Edit details</button>
@@ -643,6 +654,6 @@
       <span>WhatsApp</span>
     </a>
 
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>

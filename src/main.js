@@ -4,6 +4,7 @@ const quoteForm = document.querySelector("#quote-form");
 const confirmPanel = document.querySelector("#confirm-panel");
 const summaryList = document.querySelector("#summary-list");
 const whatsappSend = document.querySelector("#whatsapp-send");
+const emailSend = document.querySelector("#email-send");
 const copyRequest = document.querySelector("#copy-request");
 const editRequest = document.querySelector("#edit-request");
 const copyStatus = document.querySelector("#copy-status");
@@ -189,6 +190,7 @@ quoteForm.addEventListener("submit", (event) => {
   latestMessage = buildMessage(values);
   renderSummary(values);
   whatsappSend.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(latestMessage)}`;
+  emailSend.href = `mailto:kuebutornyewisdom@gmail.com?subject=${encodeURIComponent("ANS-GLOR VENTURES inquiry")}&body=${encodeURIComponent(latestMessage)}`;
   quoteForm.hidden = true;
   confirmPanel.hidden = false;
   copyStatus.textContent = "";
