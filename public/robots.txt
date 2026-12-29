@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brella63.github.io/-ans-glor-ventures-website/sitemap.xml
