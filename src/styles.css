@@ -384,6 +384,7 @@ p {
 .section,
 .honey-spotlight,
 #office,
+#shop,
 #templates,
 #quote,
 #contact,
@@ -576,6 +577,61 @@ p {
 .template-card .btn {
   justify-self: start;
   margin-top: 0.35rem;
+}
+
+.shop-grid {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.shop-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: grid;
+  align-content: start;
+  box-shadow: 0 10px 30px rgba(15, 30, 26, 0.04);
+}
+
+.shop-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--forest);
+}
+
+.shop-card-body {
+  display: grid;
+  align-content: start;
+  gap: 0.55rem;
+  padding: 1.1rem 1.15rem 1.2rem;
+}
+
+.shop-card h3 {
+  font-size: 1.12rem;
+  margin: 0;
+}
+
+.shop-price {
+  margin: 0;
+  color: var(--forest);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.shop-card .btn {
+  justify-self: start;
+  margin-top: 0.25rem;
+}
+
+.shop-store {
+  margin: 1.4rem 0 0;
+}
+
+.shop-store .text-link {
+  color: var(--forest);
 }
 
 .steps {
@@ -872,7 +928,8 @@ textarea:focus {
     padding: 1.8rem;
   }
 
-  .template-grid {
+  .template-grid,
+  .shop-grid {
     grid-template-columns: 1fr 1fr;
   }
 
@@ -929,6 +986,10 @@ textarea:focus {
 
   .template-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .shop-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
