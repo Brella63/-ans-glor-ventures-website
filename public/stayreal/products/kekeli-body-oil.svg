@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder illustration of Kekeli Body Oil</title>
+  <desc id="desc">Elegant placeholder visual of a body oil bottle. Replace this file with a real product photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24352b"/>
+      <stop offset="100%" stop-color="#121814"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d48a"/>
+      <stop offset="55%" stop-color="#c4a15a"/>
+      <stop offset="100%" stop-color="#8a6828"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.05"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="500" cy="90" r="80" fill="#c4a15a" opacity="0.14"/>
+  <path d="M70 360c40-70 70-40 110-90 28-36 40-10 78-48" fill="none" stroke="#c4a15a" stroke-width="1.2" opacity="0.35"/>
+  <ellipse cx="320" cy="400" rx="120" ry="18" fill="#000" opacity="0.28"/>
+  <g transform="translate(236 46)">
+    <rect x="62" y="8" width="44" height="22" rx="3" fill="#c4a15a"/>
+    <rect x="70" y="28" width="28" height="36" fill="#8d6a2e"/>
+    <path d="M48 78c0-10 8-18 18-18h36c10 0 18 8 18 18v18l22 28v196c0 22-18 40-40 40H66c-22 0-40-18-40-40V124l22-28V78z" fill="url(#oil)"/>
+    <path d="M48 78c0-10 8-18 18-18h36c10 0 18 8 18 18v18l22 28v196c0 22-18 40-40 40H66c-22 0-40-18-40-40V124l22-28V78z" fill="url(#shine)"/>
+    <rect x="48" y="188" width="72" height="92" rx="3" fill="#14110d" opacity="0.78"/>
+    <text x="84" y="226" text-anchor="middle" fill="#f6f1e6" font-family="Georgia, serif" font-size="14" letter-spacing="2">KEKELI</text>
+    <text x="84" y="250" text-anchor="middle" fill="#c4a15a" font-family="Georgia, serif" font-size="11" letter-spacing="1.6">BODY OIL</text>
+  </g>
+</svg>

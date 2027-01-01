@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder illustration of Coffee Body Scrub</title>
+  <desc id="desc">Elegant placeholder visual of a coffee body scrub jar. Replace this file with a real product photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efe6d6"/>
+      <stop offset="100%" stop-color="#d8c7ae"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5a3b28"/>
+      <stop offset="100%" stop-color="#2c1c14"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d5c45"/>
+      <stop offset="100%" stop-color="#24382c"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="540" cy="86" r="64" fill="#3d5c45" opacity="0.14"/>
+  <g fill="#6b442c" opacity="0.35">
+    <ellipse cx="118" cy="118" rx="10" ry="16" transform="rotate(-20 118 118)"/>
+    <ellipse cx="148" cy="142" rx="8" ry="13" transform="rotate(18 148 142)"/>
+    <ellipse cx="96" cy="150" rx="7" ry="12" transform="rotate(8 96 150)"/>
+    <ellipse cx="520" cy="340" rx="9" ry="14" transform="rotate(-12 520 340)"/>
+    <ellipse cx="548" cy="362" rx="7" ry="12" transform="rotate(22 548 362)"/>
+  </g>
+  <ellipse cx="320" cy="396" rx="150" ry="18" fill="#3d5c45" opacity="0.14"/>
+  <g transform="translate(196 86)">
+    <ellipse cx="124" cy="46" rx="112" ry="24" fill="url(#lid)"/>
+    <rect x="12" y="46" width="224" height="28" fill="#2f4a38"/>
+    <ellipse cx="124" cy="74" rx="112" ry="18" fill="#1d2e24"/>
+    <path d="M20 86h208c10 0 18 10 18 22v156c0 26-20 46-46 46H48c-26 0-46-20-46-46V108c0-12 8-22 18-22z" fill="url(#jar)"/>
+    <rect x="52" y="168" width="144" height="84" rx="3" fill="#f6f1e6" opacity="0.92"/>
+    <text x="124" y="202" text-anchor="middle" fill="#2c1c14" font-family="Georgia, serif" font-size="14" letter-spacing="1.8">COFFEE</text>
+    <text x="124" y="226" text-anchor="middle" fill="#3d5c45" font-family="Georgia, serif" font-size="12" letter-spacing="1.6">BODY SCRUB</text>
+  </g>
+</svg>
