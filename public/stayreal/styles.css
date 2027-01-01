@@ -135,18 +135,36 @@ a {
     radial-gradient(circle at 10% 90%, rgba(61, 92, 69, 0.28), transparent 36%),
     var(--black);
   color: var(--white);
-  padding: 3.2rem 0 3.6rem;
+  padding: 2.4rem 0 2.8rem;
 }
 
-.hero-frame {
+.hero-grid {
+  display: grid;
+  gap: 1.6rem;
+  align-items: center;
+}
+
+.hero-copy {
   text-align: center;
-  border: 1px solid rgba(196, 161, 90, 0.35);
-  padding: 2.2rem 1.2rem 2.4rem;
 }
 
 .hero-logo {
-  width: min(420px, 86%);
-  margin: 0 auto 1.4rem;
+  width: min(280px, 78%);
+  margin: 0 auto 1.2rem;
+}
+
+.hero-photo {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.35);
+}
+
+.hero-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
 }
 
 .eyebrow {
@@ -258,15 +276,6 @@ h3 {
   margin-bottom: 2rem;
 }
 
-.placeholder-note {
-  font-size: 0.9rem;
-}
-
-.placeholder-note code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.84em;
-}
-
 .about-grid,
 .contact-grid {
   display: grid;
@@ -278,40 +287,75 @@ h3 {
 }
 
 .product-grid,
-.why-grid {
+.why-grid,
+.merch-grid,
+.merch-photos {
   display: grid;
   gap: 1.1rem;
 }
 
 .product-card,
-.why-card {
+.why-card,
+.merch-card {
   background: var(--white);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 .product-visual {
   margin: 0;
-  position: relative;
   background: #ece6da;
+  overflow: hidden;
+  border-radius: 16px 16px 0 0;
 }
 
-.product-visual img {
+.merch-photos .product-visual {
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.product-visual img,
+.gallery-strip img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
 }
 
-.product-visual figcaption {
-  position: absolute;
-  left: 0.7rem;
-  bottom: 0.7rem;
-  background: rgba(20, 20, 20, 0.78);
-  color: var(--white);
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
+.product-meta {
+  margin: 0 0 0.35rem;
+  color: var(--gold-deep);
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 0.28rem 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.ingredients {
+  font-size: 0.9rem;
+}
+
+.merch-card {
+  padding: 1.15rem 1.15rem 1.3rem;
+}
+
+.merch-photos {
+  margin-bottom: 1.1rem;
+}
+
+.gallery-strip {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(180px, 28%);
+  gap: 0.8rem;
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+}
+
+.gallery-strip img {
+  border-radius: 14px;
+  box-shadow: var(--shadow);
 }
 
 .product-body,
@@ -440,11 +484,29 @@ h3 {
   }
 
   .hero {
-    padding: 4.6rem 0 5rem;
+    padding: 3.4rem 0 3.8rem;
   }
 
-  .hero-frame {
-    padding: 3rem 2rem 3.2rem;
+  .hero-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2.4rem;
+  }
+
+  .hero-copy {
+    text-align: left;
+  }
+
+  .hero-logo {
+    margin: 0 0 1.2rem;
+  }
+
+  .hero-lead {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .hero .hero-actions {
+    justify-content: flex-start;
   }
 
   .about-grid,
@@ -454,18 +516,29 @@ h3 {
     align-items: start;
   }
 
-  .product-grid {
+  .product-grid,
+  .merch-photos {
     grid-template-columns: 1fr 1fr;
   }
 
+  .merch-grid,
   .why-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (min-width: 1040px) {
   .product-grid {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .merch-grid,
+  .why-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
